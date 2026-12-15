@@ -2,128 +2,131 @@
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050505,50:171717,100:303030&height=220&section=header&text=coldy&fontSize=75&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=TECHNICAL%20FOUNDER%20%7C%20BUILDER%20%7C%20DEVELOPER&descSize=14&descAlignY=60" width="100%" alt="coldy animated header"/>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&height=230&color=0:050505,50:171717,100:383838&text=coldy&fontSize=80&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Independent%20Developer%20%2F%20Technical%20Founder&descAlignY=60&descSize=16" />
 
-<a href="https://github.com/c0ld-petals">
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=FFFFFF&center=true&vCenter=true&width=500&lines=Building+ideas+into+products.;Learning+by+building.;Turning+concepts+into+software.;Always+creating+something+new." alt="Animated introduction"/>
-</a>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&size=16&duration=3000&pause=1000&color=AAAAAA&center=true&vCenter=true&width=500&lines=Building+things+that+matter.;Turning+ideas+into+products.;Learning.+Building.+Improving.;Creating+my+own+digital+world." />
 
-[GitHub](https://github.com/c0ld-petals) · [Projects](#projects) · [Contact](#contact)
+<br/>
+
+[![GitHub](https://img.shields.io/badge/GitHub-c0ld--petals-111111?style=flat-square&logo=github)](https://github.com/c0ld-petals)
+[![Profile Views](https://komarev.com/ghpvc/?username=c0ld-petals&style=flat-square&color=111111&label=PROFILE+VIEWS)](https://github.com/c0ld-petals)
 
 </div>
 
 ---
 
-<a id="about"></a>
+## 01 — About me
 
-## 01 / About
+I'm **coldy** — an independent developer and technical founder.
 
-I'm **coldy**, an independent developer and technical founder interested in software engineering, product development, and experimenting with new technologies.
+I build software, experiment with technologies, and turn concepts into working products.
 
-I enjoy turning ideas into working products, building clean interfaces, and exploring what's possible with technology.
+I care about clean interfaces, practical functionality, and building things that are genuinely useful.
 
-<div align="center">
-
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2&section=header" width="80%" alt="divider"/>
-
-</div>
-
-```js
-while (alive) {
-    learn();
-    build();
-    improve();
-}
+```javascript
+const coldy = {
+    role: "Technical Founder",
+    interests: [
+        "Software Development",
+        "Product Design",
+        "Automation",
+        "Artificial Intelligence"
+    ],
+    philosophy: "Build first. Improve constantly."
+};
 ```
 
 ---
 
-<a id="projects"></a>
-
-## 02 / Projects
+## 02 — Selected projects
 
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=100&section=header&text=WHAT%20I'M%20BUILDING&fontSize=22&fontColor=ffffff" width="100%" alt="Projects banner"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=65&text=THINGS%20I'M%20BUILDING&fontSize=20&fontColor=ffffff&color=111111" width="100%" />
 
 </div>
 
-### MH Client
+### ◈ MH Client
 
-**Minecraft Client Ecosystem**
+**A Minecraft Client Ecosystem**
 
-A lightweight Minecraft client focused on performance, customization, PvP, and mod compatibility.
+A lightweight Minecraft client focused on performance, PvP, customization, and mod compatibility.
 
-`Java` `Gradle` `Fabric` `Forge` `NeoForge`
+`JAVA` `GRADLE` `FABRIC` `FORGE` `NEOFORGE`
 
-### Velora Player
+<sub>STATUS: IN DEVELOPMENT</sub>
+
+### ◈ Velora Player
 
 **Music Without Compromise**
 
-A free music player designed to deliver a polished listening experience with a clean interface.
+A free music player built around a clean interface and a polished listening experience.
 
-`JavaScript` `Web Development`
+`JAVASCRIPT` `WEB DEVELOPMENT`
 
-### More experiments
+[Explore repository →](https://github.com/c0ld-petals/velora-player)
 
-Exploring desktop applications, automation, AI-powered tools, and community-focused software.
+### ◈ Other experiments
+
+Exploring desktop applications, AI-powered tools, automation, and community-focused software.
 
 ---
 
-<a id="activity"></a>
-
-## 03 / GitHub Activity
+## 03 — Tech interests
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=c0ld-petals&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff" width="49%" alt="GitHub stats"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=c0ld-petals&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999" width="41%" alt="Top languages"/>
-
-<br/><br/>
-
-<img src="https://streak-stats.demolab.com?user=c0ld-petals&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=777777" width="80%" alt="GitHub streak"/>
-
-<br/><br/>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=c0ld-petals&bg_color=0d1117&color=ffffff&line=777777&point=ffffff&area=true&hide_border=true" width="100%" alt="Contribution activity graph"/>
+<img src="https://skillicons.dev/icons?i=java,js,html,css,gradle,git,github,linux,vscode&theme=dark&perline=5" />
 
 </div>
 
 ---
 
-## 04 / Philosophy
+## 04 — GitHub activity
 
 <div align="center">
 
-| Principle | Meaning |
-|:---:|:---|
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=c0ld-petals&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff&rank_icon=github" />
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=c0ld-petals&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999" />
+
+<br/><br/>
+
+<img width="85%" src="https://streak-stats.demolab.com?user=c0ld-petals&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=777777" />
+
+<br/><br/>
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=c0ld-petals&bg_color=0d1117&color=999999&line=ffffff&point=ffffff&area=true&hide_border=true&custom_title=Contribution%20Activity" />
+
+</div>
+
+---
+
+## 05 — Principles
+
+| PRINCIPLE | APPROACH |
+|:---|:---|
 | BUILD | Turn ideas into reality |
+| SIMPLIFY | Remove unnecessary complexity |
 | EXPLORE | Experiment with new technologies |
-| LEARN | Improve through experience |
-| REPEAT | Never stop creating |
-
-</div>
+| IMPROVE | Make every iteration better |
 
 ---
 
-<a id="contact"></a>
-
-## 05 / Contact
+## 06 — Connect
 
 <div align="center">
 
-Interested in collaborating or discussing interesting projects?
+**Have an interesting idea? Let's connect.**
 
 <a href="https://github.com/c0ld-petals">
-<img src="https://img.shields.io/badge/GitHub-c0ld--petals-111111?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile"/>
+<img src="https://img.shields.io/badge/EXPLORE%20MY%20GITHUB-ffffff?style=for-the-badge&logo=github&logoColor=000000" />
 </a>
 
 <br/><br/>
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:303030,50:171717,100:050505&height=120&section=footer" width="100%" alt="Animated footer"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&height=120&color=0:383838,50:171717,100:050505&section=footer" width="100%" />
 
-**BUILD · BREAK · LEARN · REPEAT**
-
-<sub>Designed and maintained by coldy.</sub>
+<sub>© coldy · BUILD · BREAK · LEARN · REPEAT</sub>
 
 </div>
