@@ -1,16 +1,16 @@
 # coldy
 
-\<div align="center">
+<div align="center">
 
 ### TECHNICAL FOUNDER · BUILDER · DEVELOPER
 
 Building ideas into products.
 
-[GitHub](https://github.com/c0ld-petals) · [Projects](#projects) · [Contact](#contact)
+[GitHub](https://github.com/c0ld-petals) · [Projects](#02--projects) · [Contact](#05--contact)
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2&section=header](https://capsule-render.vercel.app/api?type=rect\&color=0d1117\&height=2\&section=header)" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=2&section=header" width="100%" alt="divider"/>
 
-\</div>
+</div>
 
 ## 01 / About
 
@@ -54,13 +54,16 @@ I also explore desktop applications, automation, AI-powered tools, and community
 
 ## 03 / GitHub Activity
 
-\<div align="center">
+<div align="center">
 
-\<img src="[https://github-readme-stats.vercel.app/api?username=c0ld-petals&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff](https://github-readme-stats.vercel.app/api?username=c0ld-petals\&show_icons=true\&hide_border=true\&bg_color=0d1117\&title_color=ffffff\&text_color=999999\&icon_color=ffffff)" width="49%" /> \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=c0ld-petals&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999](https://github-readme-stats.vercel.app/api/top-langs/?username=c0ld-petals\&layout=compact\&hide_border=true\&bg_color=0d1117\&title_color=ffffff\&text_color=999999)" width="41%" />
+<img src="https://github-readme-stats.vercel.app/api?username=c0ld-petals&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999&icon_color=ffffff" width="49%" alt="GitHub statistics"/>
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=c0ld-petals&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=999999" width="41%" alt="Most used languages"/>
 
-\<img src="[https://streak-stats.demolab.com?user=c0ld-petals&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=777777](https://streak-stats.demolab.com?user=c0ld-petals\&hide_border=true\&background=0D1117\&ring=FFFFFF\&fire=FFFFFF\&currStreakLabel=FFFFFF\&sideLabels=999999\&dates=777777)" width="75%" />
+<br/>
 
-\</div>
+<img src="https://streak-stats.demolab.com?user=c0ld-petals&hide_border=true&background=0D1117&ring=FFFFFF&fire=FFFFFF&currStreakLabel=FFFFFF&sideLabels=999999&dates=777777" width="75%" alt="GitHub contribution streak"/>
+
+</div>
 
 ---
 
@@ -82,10 +85,12 @@ Interested in collaborating, discussing projects, or exchanging ideas?
 
 ---
 
-\<div align="center">
+<div align="center">
 
-\<sub>Designed and maintained by coldy.\</sub>
+<sub>Designed and maintained by coldy.</sub>
 
-\<sub>BUILD · BREAK · LEARN · REPEAT\</sub>
+<br/>
 
-\</div>
+<sub>BUILD · BREAK · LEARN · REPEAT</sub>
+
+</div>
